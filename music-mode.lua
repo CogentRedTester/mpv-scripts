@@ -43,7 +43,7 @@ local o = {
     input_section = "music",
 
     --dispays the metadata of the track on the osd when music mode is on
-    --there is also a script message to enable this seperately
+    --there is also a script message to enable this separately
     show_metadata = false
 }
 
